@@ -1,0 +1,20 @@
+# Environment — may contain secrets; commit .env.example instead
+.env
+.env.local
+.env.*.local
+
+# Docker Compose local overrides
+docker-compose.override.yml
+docker-compose.local.yml
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
